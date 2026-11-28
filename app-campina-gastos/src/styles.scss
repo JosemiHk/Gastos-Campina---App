@@ -25,7 +25,11 @@ html {
 
 body {
   margin: 0;
-  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    sans-serif;
   background: var(--background);
   color: var(--text);
   font-size: 14px;
@@ -421,6 +425,11 @@ button {
   color: var(--text-secondary);
 }
 
+.field-error {
+  color: var(--danger-text) !important;
+  font-size: 12px;
+}
+
 .field input[aria-invalid='true'],
 .field select[aria-invalid='true'],
 .field textarea[aria-invalid='true'] {
@@ -508,6 +517,11 @@ tbody tr:hover {
 .text-button:hover:not(:disabled) {
   background: var(--brand-green-soft);
   color: var(--brand-bordeaux);
+}
+
+.text-button:disabled {
+  color: var(--text-secondary);
+  opacity: 0.7;
 }
 
 .separator {

@@ -110,7 +110,7 @@ export class SummaryPage {
         width: 540,
         height: Math.ceil(element.scrollHeight) || 675,
         pixelRatio: 2,
-        backgroundColor: '#053931',
+        backgroundColor: '#0F3D3A',
         style: { width: '540px', maxWidth: 'none', minHeight: '0' },
         cacheBust: false,
       });

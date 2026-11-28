@@ -1,50 +1,63 @@
 .year-select {
-  min-width: 110px;
+  min-width: 116px;
 }
+
 .history-overview {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 24px;
 }
+
 .history-overview .eyebrow {
-  color: #bce0d6;
+  color: var(--brand-cream);
 }
+
 .annual-total {
   display: block;
   font-size: 44px;
-  letter-spacing: -1.5px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
   margin: 14px 0 8px;
+  color: #ffffff;
 }
+
 .history-overview p {
-  font-size: 12px;
+  font-size: 12.5px;
   margin-bottom: 0;
 }
+
 .average {
   display: grid;
   align-content: center;
   gap: 8px;
   padding-left: 32px;
-  border-left: 1px solid #ffffff25;
+  border-left: 1px solid rgba(245, 218, 191, 0.22);
   font-size: 12px;
-  color: #c0ded4;
+  color: var(--text-on-dark-muted);
 }
+
 .average strong {
   font-size: 26px;
-  color: white;
+  font-weight: 700;
+  color: #ffffff;
 }
+
 .average small {
-  font-size: 10px;
+  font-size: 11px;
 }
+
+// Monthly bar chart using official chart palette tokens
 .monthly-chart {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
   display: flex;
   gap: 20px;
   justify-content: space-around;
   align-items: flex-end;
-  border-top: 1px solid #ffffff20;
+  border-top: 1px solid rgba(245, 218, 191, 0.2);
   padding-top: 28px;
   margin-top: 4px;
 }
+
 .chart-column {
   display: flex;
   flex-direction: column;
@@ -54,111 +67,152 @@
   max-width: 100px;
   min-width: 0;
   font-size: 11px;
-  color: #d5e9e2;
+  color: var(--text-on-dark-muted);
 }
+
 .chart-amount {
   font-size: 10px;
+  color: var(--brand-cream);
 }
+
 .bar-track {
-  height: 90px;
+  height: 94px;
   width: 100%;
   max-width: 52px;
   display: flex;
   align-items: flex-end;
 }
+
 .bar {
   display: block;
   width: 100%;
-  min-height: 3px;
-  background: #3e8073;
-  border-radius: 5px 5px 0 0;
+  min-height: 4px;
+  background: var(--chart-6);
+  border: 1px solid rgba(245, 218, 191, 0.26);
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  transition:
+    background-color var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
 }
+
+.chart-column:hover .bar:not(.current) {
+  background: var(--chart-3);
+}
+
 .bar.current {
-  background: #adefe7;
+  background: var(--chart-4);
+  border-color: rgba(255, 255, 255, 0.45);
 }
+
+// Period list (table-like hierarchy, generous spacing, refined hover)
 .period-card {
   padding: 0;
-  box-shadow: none;
   overflow: hidden;
 }
+
 .period-card summary {
   display: flex;
   gap: 18px;
   align-items: center;
-  padding: 22px 24px;
+  padding: 22px 26px;
   cursor: pointer;
   list-style: none;
+  transition: background-color var(--motion-fast) var(--motion-ease);
 }
+
+.period-card summary:hover {
+  background: var(--brand-cream-subtle);
+}
+
 .period-card summary::-webkit-details-marker {
   display: none;
 }
+
 .period-name {
   flex: 1;
   display: grid;
   gap: 4px;
   min-width: 0;
 }
+
 .period-name strong {
   font-size: 16px;
   text-transform: capitalize;
-  color: var(--primary);
+  color: var(--text);
 }
+
 .period-name > span {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--text-secondary);
 }
+
 .period-total {
   font-size: 22px;
-  color: var(--primary);
+  font-weight: 700;
+  color: var(--brand-bordeaux);
   margin-left: 12px;
 }
+
 .expand {
   font-size: 22px;
-  color: var(--secondary);
+  color: var(--brand-green);
   font-weight: 400;
+  transition: transform var(--motion-fast) var(--motion-ease);
 }
+
 .period-card[open] .expand {
   transform: rotate(45deg);
+  color: var(--brand-bordeaux);
 }
+
 .period-detail {
-  padding: 0 24px 24px;
+  padding: 0 26px 26px;
   margin-left: 62px;
 }
+
 .service-list {
   display: flex;
   gap: 12px 24px;
   flex-wrap: wrap;
   border-top: 1px solid var(--border);
   padding-top: 20px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--text-secondary);
 }
+
 .service-list strong {
-  font-weight: 500;
+  font-weight: 600;
   color: var(--text);
 }
+
 .service-list small {
-  font-size: 10px;
+  font-size: 11px;
 }
+
 .historical-groups {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
   margin-top: 20px;
 }
+
 .historical-groups > span {
   display: flex;
   gap: 10px;
   border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--background);
-  padding: 7px 12px;
-  font-size: 11px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-soft);
+  padding: 7px 14px;
+  font-size: 12px;
+  color: var(--text);
 }
+
 .historical-groups strong {
-  font-weight: 600;
-  color: var(--primary);
+  font-weight: 700;
+  color: var(--brand-bordeaux);
 }
+
 .detail-footer {
   display: flex;
   justify-content: space-between;
@@ -166,14 +220,17 @@
   gap: 16px;
   margin-top: 24px;
 }
+
 .detail-footer > a {
   font-size: 12px;
 }
+
 .detail-footer > a app-icon {
   margin: 0 0 0 8px;
   width: 16px;
   height: 16px;
 }
+
 @media (max-width: 767px) {
   .page-heading {
     flex-direction: row;
@@ -186,7 +243,7 @@
     font-size: 12px;
   }
   .year-select {
-    min-width: 88px;
+    min-width: 90px;
   }
   .year-select select {
     font-size: 12px;
@@ -203,16 +260,16 @@
   .average {
     padding: 16px 0 0;
     border-left: 0;
-    border-top: 1px solid #ffffff20;
+    border-top: 1px solid rgba(245, 218, 191, 0.2);
     grid-template-columns: 1fr auto;
     gap: 6px 12px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .average strong {
     font-size: 20px;
   }
   .average small {
-    grid-column: 1/-1;
+    grid-column: 1 / -1;
   }
   .monthly-chart {
     gap: 10px;
@@ -241,21 +298,21 @@
     height: 38px;
   }
   .period-name strong {
-    font-size: 14px;
+    font-size: 15px;
   }
   .period-name > span {
-    font-size: 10px;
+    font-size: 11px;
   }
   .period-card summary > .badge {
-    font-size: 9px;
+    font-size: 10px;
   }
   .period-total {
     width: calc(100% - 44px);
-    margin: 8px 0 0 0;
+    margin: 8px 0 0;
     padding: 12px 14px;
-    background: var(--background);
+    background: var(--surface-soft);
     border: 1px solid var(--border);
-    border-radius: 10px;
+    border-radius: var(--radius-sm);
     font-size: 22px;
     text-align: right;
   }
@@ -268,14 +325,14 @@
   }
   .service-list {
     gap: 8px 16px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .historical-groups {
     gap: 8px;
     margin-top: 16px;
   }
   .historical-groups > span {
-    font-size: 10px;
+    font-size: 11px;
     padding: 6px 10px;
   }
   .detail-footer {
@@ -284,6 +341,6 @@
   }
   .detail-footer > a {
     width: 100%;
-    font-size: 11px;
+    font-size: 12px;
   }
 }

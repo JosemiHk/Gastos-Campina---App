@@ -4,195 +4,247 @@ fieldset {
   margin: 0;
   min-width: 0;
 }
+
 fieldset:disabled input,
 fieldset:disabled select {
-  background: var(--background);
+  background: var(--surface-soft);
   color: var(--text-secondary);
 }
+
 .settings-layout {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
   gap: 28px;
 }
+
 .settings-layout .section-heading {
   margin-top: 0;
 }
+
 .group-settings {
-  padding: 20px;
-  box-shadow: none;
+  padding: 22px;
 }
+
 .group-settings h3 {
   font-size: 15px;
   margin: 0;
 }
+
 .group-settings p {
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .group-settings .row > .badge {
-  font-size: 9px;
+  font-size: 10px;
   white-space: nowrap;
 }
+
 .group-settings .grow {
   overflow-wrap: anywhere;
 }
+
 .group-services {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 18px;
 }
+
 .group-editor {
-  margin-top: 20px;
+  margin-top: 18px;
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
 }
+
 .group-editor summary {
-  color: var(--secondary);
-  font-size: 12px;
+  color: var(--brand-bordeaux);
+  font-size: 12.5px;
+  font-weight: 600;
   cursor: pointer;
-  padding: 10px 0;
+  padding: 8px 0;
 }
+
 .group-editor[open] summary {
   margin-bottom: 12px;
 }
+
 .member-fields {
   gap: 12px;
 }
+
 .member-row {
   display: flex;
   gap: 8px;
   align-items: flex-end;
 }
+
 .member-row .grow {
   flex: 1;
   min-width: 0;
 }
+
 .service-choices {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
-  margin-top: 20px;
+  margin-top: 18px;
 }
+
 .service-choices legend {
   font-size: 12px;
+  font-weight: 600;
   color: var(--text-secondary);
   margin-bottom: 8px;
 }
+
 .service-choices label {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   min-height: 44px;
-  font-size: 12px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
 }
+
 .service-choices input {
   width: 18px;
   height: 18px;
-  accent-color: var(--primary);
+  accent-color: var(--brand-bordeaux);
 }
+
 .service-choices app-icon {
   width: 16px;
   height: 16px;
+  color: var(--brand-green);
 }
+
 .group-services .badge {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
 }
+
 .group-services app-icon {
-  width: 13px;
-  height: 13px;
+  width: 14px;
+  height: 14px;
 }
+
 .excluded {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--text-secondary);
   padding: 4px 0;
 }
+
 .groups-note {
   margin-top: 20px;
-  font-size: 12px;
+  font-size: 12.5px;
 }
-.rule-card {
-  box-shadow: none;
-}
+
 .rule-card h3 {
   margin: 0;
   font-size: 15px;
 }
+
 .rule-card .row p {
-  font-size: 11px;
-}
-.rule-card > p {
   font-size: 12px;
+}
+
+.rule-card > p {
+  font-size: 12.5px;
   margin: 14px 0 0;
 }
+
 .formula {
   padding: 12px 14px;
   border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--background);
-  font-size: 12px;
-  color: var(--secondary);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--brand-green);
   margin-top: 18px;
 }
+
 .fixed-setting {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   padding: 16px;
-  background: var(--surface-variant);
-  border-radius: 12px;
+  background: var(--brand-bordeaux-soft);
+  border: 1px solid rgba(108, 21, 30, 0.16);
+  border-radius: var(--radius-md);
   margin-top: 18px;
 }
+
 .fixed-setting > div:first-child {
   display: grid;
   gap: 4px;
-  font-size: 12px;
+  font-size: 12.5px;
+  color: var(--text);
 }
+
 .fixed-setting > div:first-child > span {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--text-secondary);
 }
+
 .fixed-input {
   display: flex;
   align-items: center;
   gap: 8px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
   padding-left: 12px;
   color: var(--text-secondary);
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    box-shadow var(--motion-fast) var(--motion-ease);
 }
+
 .fixed-input input {
-  border: 0;
+  border: 0 !important;
+  box-shadow: none !important;
   background: transparent;
   min-height: 42px;
   width: 100px;
   padding: 8px;
   text-align: right;
-  font-weight: 600;
-  color: var(--primary);
+  font-weight: 700;
+  color: var(--brand-bordeaux);
 }
+
 .fixed-input input:focus {
   outline: 0;
 }
+
 .fixed-input:focus-within {
-  outline: 2px solid var(--secondary);
+  border-color: var(--brand-bordeaux);
+  box-shadow: var(--focus-ring);
 }
+
 .transfer-settings {
   margin-top: 28px;
 }
+
 .transfer-settings > .section-heading {
   margin-top: 0;
 }
+
 .transfer-settings .section-heading p {
-  font-size: 12px;
+  font-size: 12.5px;
   margin: 6px 0 0;
 }
+
 .account-form {
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   padding: 20px;
-  background: var(--background);
+  background: var(--surface-soft);
 }
+
 .account-heading {
   display: flex;
   justify-content: space-between;
@@ -200,42 +252,68 @@ fieldset:disabled select {
   gap: 12px;
   margin-bottom: 16px;
 }
+
 .account-heading h3 {
   font-size: 14px;
   margin: 0;
 }
+
 .account-heading > button {
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .account-form .field label {
   font-size: 12px;
 }
+
 .account-form .field input,
 .account-form .field select {
-  background: #fff;
+  background: var(--surface);
 }
+
 .add-account {
   margin-top: 20px;
 }
+
 .settings-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 24px;
-  margin-top: 24px;
+  margin-top: 26px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
 }
+
 .settings-footer p {
   font-size: 12px;
   margin: 0;
-  max-width: 460px;
+  max-width: 500px;
 }
+
 .settings-error {
   margin-top: 24px;
 }
-.field-error {
-  color: var(--error) !important;
-  font-size: 12px;
+
+.weight-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
 }
+
+.weight-fields input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.activation-note {
+  margin-bottom: 24px;
+}
+
 @media (max-width: 1100px) {
   .settings-layout {
     grid-template-columns: 1fr;
@@ -245,6 +323,7 @@ fieldset:disabled select {
     font-size: 13px;
   }
 }
+
 @media (max-width: 767px) {
   .group-settings {
     padding: 18px;
@@ -266,14 +345,14 @@ fieldset:disabled select {
     padding: 20px;
   }
   .rule-card > p {
-    font-size: 11px;
+    font-size: 11.5px;
   }
   .fixed-setting {
     padding: 14px;
     gap: 8px;
   }
   .fixed-setting > div:first-child {
-    font-size: 11px;
+    font-size: 11.5px;
   }
   .fixed-input {
     font-size: 12px;
@@ -284,7 +363,7 @@ fieldset:disabled select {
     font-size: 13px;
   }
   .formula {
-    font-size: 11px;
+    font-size: 11.5px;
   }
   .transfer-settings {
     padding: 20px;
@@ -293,7 +372,7 @@ fieldset:disabled select {
     align-items: flex-start;
   }
   .transfer-settings .section-heading > .badge {
-    font-size: 9px;
+    font-size: 10px;
     white-space: nowrap;
   }
   .account-form {
@@ -303,27 +382,14 @@ fieldset:disabled select {
     flex-direction: column-reverse;
     align-items: stretch;
     gap: 16px;
+    padding: 18px;
   }
   .settings-footer p {
-    font-size: 11px;
+    font-size: 11.5px;
     text-align: center;
   }
   .add-account {
     width: 100%;
     font-size: 12px;
   }
-}
-
-.weight-fields {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  gap: 12px;
-  margin-top: 16px;
-}
-.weight-fields input {
-  width: 100%;
-  box-sizing: border-box;
-}
-.activation-note {
-  margin-bottom: 24px;
 }
