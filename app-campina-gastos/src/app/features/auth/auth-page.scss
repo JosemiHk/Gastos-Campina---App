@@ -2,107 +2,149 @@
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-  background: radial-gradient(ellipse at 5% 20%, #dff5f0 0, transparent 40%), var(--background);
+  background: radial-gradient(ellipse at 12% 18%, var(--brand-cream-soft) 0, transparent 48%),
+    var(--background);
 }
+
 .auth-header {
-  height: 88px;
+  height: 82px;
   padding: 0 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #ffffffd9;
-  border-bottom: 1px solid var(--border);
+  background: var(--brand-green);
+  border-bottom: 1px solid rgba(245, 218, 191, 0.16);
+  --brand-title-color: #ffffff;
+  --brand-subtitle-color: var(--brand-cream);
+  --brand-mark-bg: var(--brand-bordeaux);
+  --brand-mark-color: var(--brand-cream);
 }
+
 .auth-header > a {
   text-decoration: none;
 }
+
 .header-hint {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--text-secondary);
+  color: var(--brand-cream);
   font-size: 12px;
+  font-weight: 500;
 }
+
 .header-hint app-icon {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
+  color: var(--brand-cream);
 }
+
 .auth-main {
   flex: 1;
-  padding: 56px 24px 32px;
+  padding: 52px 24px 32px;
 }
+
 .login-main {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
+
 .login-card {
-  max-width: 940px;
+  max-width: 960px;
   width: 100%;
   display: grid;
-  grid-template-columns: 42% 58%;
+  grid-template-columns: 43% 57%;
   padding: 0;
-  border-radius: 20px;
+  border-radius: var(--radius-xl);
   overflow: hidden;
-  box-shadow: 0 16px 40px -8px #05393112;
+  box-shadow: var(--shadow-lg);
 }
+
 .welcome {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  background: #eff5f3;
-  padding: 40px;
-  border-right: 1px solid var(--border);
+  background: linear-gradient(160deg, var(--brand-green) 0%, #154e4a 100%);
+  color: #ffffff;
+  padding: 42px;
+  border-right: 1px solid rgba(245, 218, 191, 0.14);
 }
+
+.welcome .badge {
+  background: rgba(245, 218, 191, 0.14);
+  color: var(--brand-cream);
+  border-color: rgba(245, 218, 191, 0.24);
+}
+
 .welcome h1 {
-  font-size: 26px;
+  font-size: 28px;
   margin-top: 28px;
+  color: #ffffff;
 }
+
 .welcome p {
   font-size: 14px;
   line-height: 1.7;
+  color: var(--text-on-dark-muted);
 }
+
 .welcome-detail {
   width: 100%;
   padding: 18px;
   margin-top: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(245, 218, 191, 0.2);
   box-shadow: none;
+  color: #ffffff;
 }
+
 .welcome-detail .separator {
   margin: 12px 0;
+  border-top-color: rgba(245, 218, 191, 0.18);
 }
+
 .welcome-detail .muted {
   font-size: 11px;
+  color: var(--brand-cream);
 }
+
 .welcome-detail .row {
-  font-size: 11px;
+  font-size: 12px;
   gap: 8px;
 }
+
 .welcome-detail app-icon {
   width: 16px;
   height: 16px;
-  color: var(--secondary);
+  color: var(--brand-cream);
 }
+
 .welcome-foot {
   display: flex;
   gap: 8px;
   align-items: center;
   font-size: 11px;
-  color: var(--text-secondary);
+  color: var(--brand-cream);
   margin-top: auto;
-  padding-top: 64px;
+  padding-top: 60px;
 }
+
 .welcome-foot app-icon {
   width: 16px;
   height: 16px;
 }
+
 .welcome-mobile-icon {
   display: none;
 }
+
 .login-form {
-  padding: 40px;
+  padding: 42px;
+  background: var(--surface);
 }
+
 .form-title {
   display: flex;
   justify-content: space-between;
@@ -110,84 +152,108 @@
   gap: 8px;
   margin-bottom: 4px;
 }
+
 .form-title h2 {
   margin: 0;
 }
+
 .form-title + p {
-  font-size: 12px;
+  font-size: 13px;
   margin-bottom: 28px;
 }
+
 .input-icon {
   position: relative;
 }
+
 .input-icon > app-icon {
   position: absolute;
   left: 14px;
-  top: 15px;
+  top: 14px;
   width: 20px;
   height: 20px;
   color: var(--text-secondary);
 }
+
 .input-icon input {
   padding-left: 44px;
 }
+
 .field-error {
-  color: var(--error) !important;
+  color: var(--danger-text) !important;
 }
+
 .login-form form > button {
   width: 100%;
 }
+
 .roles {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
   margin-top: 12px;
 }
+
 .roles > div {
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--background);
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
   padding: 14px;
 }
+
 .roles app-icon {
   width: 17px;
   height: 17px;
   margin-right: 6px;
-  color: var(--secondary);
+  color: var(--brand-bordeaux);
 }
+
 .roles strong {
   font-size: 12px;
+  color: var(--text);
 }
+
 .roles p {
   font-size: 11px;
   margin: 8px 0 0;
 }
+
 .login-form > .eyebrow {
   font-size: 10px;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.08em;
 }
+
 .recovery-link {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   margin-top: 26px;
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .recovery-link > span {
   color: var(--text-secondary);
 }
+
 .recovery-link a {
   display: flex;
   align-items: center;
   gap: 6px;
   text-decoration: none;
   font-weight: 600;
+  color: var(--brand-bordeaux);
 }
+
+.recovery-link a:hover {
+  color: var(--brand-bordeaux-hover);
+}
+
 .recovery-link app-icon {
   width: 16px;
   height: 16px;
 }
+
 .security-foot {
   display: flex;
   gap: 28px;
@@ -196,84 +262,100 @@
   color: var(--text-secondary);
   font-size: 12px;
 }
+
 .security-foot > span {
   display: flex;
   gap: 8px;
   align-items: center;
 }
+
 .security-foot app-icon {
   width: 17px;
   height: 17px;
-  color: var(--secondary);
+  color: var(--brand-green);
 }
+
 .auth-footer {
   text-align: center;
   padding: 24px;
   font-size: 11px;
   color: var(--text-secondary);
 }
+
 .auth-footer span {
   margin: 0 8px;
 }
+
 .access-card {
   max-width: 680px;
   margin: 0 auto;
-  padding: 40px 48px;
+  padding: 42px 48px;
   text-align: center;
-  border-radius: 20px;
+  border-radius: var(--radius-xl);
 }
+
 .auth-emblem {
   display: grid;
   place-items: center;
-  width: 88px;
-  height: 88px;
-  margin: 0 auto 30px;
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 28px;
   border-radius: 50%;
-  background: #ddf6ef;
-  border: 12px solid #f1fbf8;
-  color: var(--secondary);
+  background: var(--brand-bordeaux-soft);
+  border: 10px solid var(--surface-soft);
+  color: var(--brand-bordeaux);
 }
+
 .auth-emblem app-icon {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
 }
+
 .access-card h1 {
   font-size: 32px;
   line-height: 1.25;
-  letter-spacing: -1px;
 }
+
 .intro {
   font-size: 15px;
   line-height: 1.7;
-  max-width: 570px;
-  margin: 16px auto 24px;
+  max-width: 560px;
+  margin: 14px auto 24px;
 }
+
 .email-chip {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  background: var(--background);
-  padding: 12px 18px;
+  background: var(--surface-soft);
+  padding: 11px 18px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   text-decoration: none;
   font-size: 13px;
+  color: var(--brand-green);
 }
+
 .email-chip span {
   font-size: 11px;
   text-decoration: underline;
+  color: var(--brand-bordeaux);
 }
+
 .email-chip app-icon {
   width: 16px;
   height: 16px;
 }
+
 .otp-form {
   margin-top: 32px;
   gap: 24px;
 }
+
 .otp-form .eyebrow {
   font-size: 11px;
 }
+
 .otp-inputs {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -282,6 +364,7 @@
   width: 100%;
   margin: 0 auto;
 }
+
 .otp-inputs input {
   width: 100%;
   min-width: 0;
@@ -290,16 +373,21 @@
   border-radius: 14px;
   text-align: center;
   font-size: 28px;
-  font-weight: 600;
-  background: #fff;
-  color: var(--primary);
-  caret-color: var(--secondary);
+  font-weight: 700;
+  background: var(--surface);
+  color: var(--brand-bordeaux);
+  caret-color: var(--brand-bordeaux);
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    box-shadow var(--motion-fast) var(--motion-ease);
 }
+
 .otp-inputs input:focus {
-  border-color: var(--primary);
-  outline: 3px solid #bcece0;
-  outline-offset: 2px;
+  border-color: var(--brand-bordeaux);
+  box-shadow: var(--focus-ring);
+  outline: none;
 }
+
 .resend {
   display: flex;
   align-items: center;
@@ -309,51 +397,63 @@
   font-size: 12px;
   color: var(--text-secondary);
 }
+
 .resend .text-button {
   font-size: 12px;
 }
+
 .text-button:disabled {
   color: var(--text-secondary);
   opacity: 0.7;
 }
+
 .access-card > .rule-note {
   text-align: left;
 }
+
 .recovery-form {
   text-align: left;
   margin: 32px 0 16px;
   gap: 24px;
 }
+
 .support-note {
   display: flex;
   gap: 12px;
   text-align: left;
   color: var(--text-secondary);
-  background: var(--background);
-  margin: 24px -48px -40px;
-  padding: 24px 32px;
+  background: var(--surface-soft);
+  margin: 24px -48px -42px;
+  padding: 22px 32px;
   font-size: 12px;
   border-top: 1px solid var(--border);
 }
+
 .sent-card {
   max-width: 900px;
 }
+
 .recipient {
   text-align: left;
   align-items: center;
   margin: 32px 0;
 }
+
 .recipient > div {
   flex: 1;
   min-width: 0;
 }
+
 .recipient strong {
   display: block;
   overflow-wrap: anywhere;
+  color: var(--text);
 }
+
 .recipient .muted {
   font-size: 11px;
 }
+
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -361,50 +461,60 @@
   text-align: left;
   margin: 32px 0;
 }
+
 .steps > div {
   padding: 20px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--background);
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
 }
+
 .step-number {
   display: grid;
   place-items: center;
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #e3eeea;
-  margin-bottom: 18px;
-  font-weight: 600;
+  background: var(--brand-green);
+  color: #ffffff;
+  margin-bottom: 16px;
+  font-weight: 700;
+  font-size: 13px;
 }
+
 .steps h3 {
   font-size: 14px;
 }
+
 .steps p {
   font-size: 12px;
   margin-bottom: 0;
 }
+
 .sent-card .actions {
   justify-content: center;
 }
+
 .access-card > button {
   margin: 16px 0;
   width: 100%;
 }
+
 .access-card > .error-message {
   margin-bottom: 20px;
   text-align: left;
 }
+
 @media (max-width: 767px) {
   .auth-header {
-    height: 76px;
+    height: 74px;
     padding: 0 20px;
   }
   .header-hint {
     display: none;
   }
   .auth-main {
-    padding: 32px 16px 16px;
+    padding: 28px 16px 16px;
   }
   .login-card {
     display: flex;
@@ -415,21 +525,28 @@
     overflow: visible;
   }
   .welcome {
-    padding: 0 12px 28px;
+    padding: 0 12px 24px;
     text-align: center;
     align-items: center;
     background: transparent;
     border: 0;
+    color: var(--text);
+  }
+  .welcome .badge {
+    background: var(--brand-green-soft);
+    color: var(--brand-green);
+    border-color: rgba(15, 61, 58, 0.16);
   }
   .welcome-mobile-icon {
     display: grid;
     place-items: center;
-    width: 92px;
-    height: 92px;
-    background: #daf3ed;
-    border: 12px solid #effaf6;
+    width: 88px;
+    height: 88px;
+    background: var(--brand-green);
+    border: 10px solid var(--surface-soft);
     border-radius: 50%;
-    margin: 0 0 24px;
+    color: var(--brand-cream);
+    margin: 0 0 22px;
     order: -1;
   }
   .welcome-mobile-icon app-icon {
@@ -437,38 +554,35 @@
     height: 32px;
   }
   .welcome h1 {
-    margin-top: 24px;
-    font-size: 30px;
+    margin-top: 20px;
+    font-size: 28px;
+    color: var(--text);
   }
   .welcome p {
     margin-bottom: 0;
-    font-size: 15px;
+    font-size: 14px;
+    color: var(--text-secondary);
   }
   .welcome-detail,
   .welcome-foot {
     display: none;
   }
   .login-form {
-    background: #fff;
+    background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 16px;
+    border-radius: var(--radius-lg);
     padding: 24px;
     box-shadow: var(--shadow);
   }
-  .form-title {
-    display: none;
-  }
+  .form-title,
   .form-title + p {
     display: none;
   }
   .roles {
     grid-template-columns: 1fr;
   }
-  .roles > div {
-    padding: 14px;
-  }
   .roles p {
-    margin: 4px 0 0 27px;
+    margin: 4px 0 0 25px;
   }
   .recovery-link {
     align-items: flex-start;
@@ -479,14 +593,14 @@
   .security-foot {
     flex-wrap: wrap;
     gap: 12px 20px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .security-foot > span:last-child {
     display: none;
   }
   .auth-footer {
     font-size: 10px;
-    padding: 28px 20px;
+    padding: 24px 20px;
   }
   .access-card {
     padding: 24px 20px;
@@ -495,13 +609,13 @@
     background: transparent;
   }
   .access-card h1 {
-    font-size: 28px;
+    font-size: 26px;
   }
   .intro {
     font-size: 14px;
   }
   .email-chip {
-    padding: 12px;
+    padding: 11px 14px;
     font-size: 12px;
     gap: 8px;
     flex-wrap: wrap;
@@ -512,11 +626,11 @@
   }
   .otp-inputs input {
     height: 54px;
-    border-radius: 12px;
+    border-radius: var(--radius-md);
     font-size: 24px;
   }
   .otp-form {
-    margin-top: 28px;
+    margin-top: 26px;
   }
   .otp-form .eyebrow {
     font-size: 10px;
@@ -527,15 +641,16 @@
   }
   .recovery-form {
     padding: 20px;
-    background: white;
+    background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 16px;
-    margin: 28px -8px 16px;
+    border-radius: var(--radius-lg);
+    margin: 26px -6px 16px;
+    box-shadow: var(--shadow);
   }
   .support-note {
-    margin: 24px 0 0;
+    margin: 22px 0 0;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: var(--radius-md);
     padding: 16px;
   }
   .desktop-only {
@@ -547,8 +662,8 @@
     margin: 24px 0;
   }
   .steps > div {
-    padding: 20px;
-    background: white;
+    padding: 18px;
+    background: var(--surface);
     display: grid;
     grid-template-columns: 32px 1fr;
     gap: 4px 14px;
@@ -566,7 +681,7 @@
   .recipient {
     margin: 24px 0;
     flex-wrap: wrap;
-    background: white;
+    background: var(--surface);
   }
   .recipient .badge {
     margin-left: 36px;

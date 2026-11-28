@@ -11,7 +11,7 @@ import { errorMessage } from '../../core/errors';
   template:
     '<h2 mat-dialog-title>{{ data.name }}</h2><mat-dialog-content>@if(data.type.startsWith("image/")){<img [src]="data.url" [alt]="data.name">}@else{<p>El comprobante PDF se abrirá en una nueva pestaña.</p>}<p>Este enlace de acceso privado vence en cinco minutos.</p></mat-dialog-content><mat-dialog-actions><a mat-flat-button [href]="data.url" target="_blank" rel="noopener noreferrer">Abrir comprobante</a><button mat-button mat-dialog-close>Cerrar</button></mat-dialog-actions>',
   styles:
-    'img{display:block;max-width:100%;max-height:65vh;margin:auto}p{margin-top:16px;font-size:12px}',
+    'img{display:block;max-width:100%;max-height:65vh;margin:auto;border-radius:12px;border:1px solid var(--border)}p{margin-top:16px;font-size:12px;color:var(--text-secondary)}',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FilePreview {

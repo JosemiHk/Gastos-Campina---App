@@ -15,26 +15,36 @@
             </p>
           </div>
           @if (detailed()) {
-            <span class="badge" [class.pending]="store.balance(group.code) > 0">{{
-              store.balance(group.code) > 0
-                ? 'Pendiente'
-                : store.paid(group.code) > 0
-                  ? 'Pagado'
-                  : 'Sin saldo'
-            }}</span>
+            <span
+              class="badge"
+              [class.pending]="store.balance(group.code) > 0"
+              [class.success]="store.balance(group.code) <= 0 && store.paid(group.code) > 0"
+              >{{
+                store.balance(group.code) > 0
+                  ? 'Pendiente'
+                  : store.paid(group.code) > 0
+                    ? 'Pagado'
+                    : 'Sin saldo'
+              }}</span
+            >
           }
         </div>
         <div class="group-total">
           <span class="muted">{{ detailed() ? 'Cuota del mes' : '' }}</span
           ><strong class="money">{{ money(store.totals()[group.code]) }}</strong>
           @if (!detailed()) {
-            <span class="badge" [class.pending]="store.balance(group.code) > 0">{{
-              store.balance(group.code) > 0
-                ? 'Pendiente'
-                : store.paid(group.code) > 0
-                  ? 'Pagado'
-                  : 'Sin saldo'
-            }}</span>
+            <span
+              class="badge"
+              [class.pending]="store.balance(group.code) > 0"
+              [class.success]="store.balance(group.code) <= 0 && store.paid(group.code) > 0"
+              >{{
+                store.balance(group.code) > 0
+                  ? 'Pendiente'
+                  : store.paid(group.code) > 0
+                    ? 'Pagado'
+                    : 'Sin saldo'
+              }}</span
+            >
           }
         </div>
         @if (detailed()) {
