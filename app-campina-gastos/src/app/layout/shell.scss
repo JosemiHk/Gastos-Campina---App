@@ -1,98 +1,152 @@
 :host {
   display: block;
 }
+
 .skip-link {
   position: fixed;
   top: -80px;
   left: 20px;
   z-index: 1000;
-  background: var(--primary);
-  color: white;
-  padding: 12px;
-  border-radius: 8px;
+  background: var(--brand-bordeaux);
+  color: #ffffff;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
 }
+
 .skip-link:focus {
   top: 12px;
 }
+
+// Sidebar — Green #0F3D3A, White text, Bordeaux #6C151E active, Lighter green hover
 .sidebar {
-  width: 264px;
+  width: 268px;
   position: fixed;
   inset: 0 auto 0 0;
-  border-right: 1px solid var(--border);
-  background: #fff;
+  border-right: 1px solid rgba(245, 218, 191, 0.14);
+  background: var(--brand-green);
+  color: var(--text-on-dark);
   display: flex;
   flex-direction: column;
   padding: 28px 20px;
   z-index: 20;
+  --brand-title-color: #ffffff;
+  --brand-subtitle-color: var(--brand-cream);
+  --brand-mark-bg: var(--brand-bordeaux);
+  --brand-mark-color: var(--brand-cream);
 }
+
 .brand-link {
   text-decoration: none;
+  border-radius: var(--radius-md);
 }
+
 .household-label {
   display: flex;
   gap: 10px;
   align-items: center;
-  background: var(--background);
-  padding: 14px 12px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  margin: 28px 0;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 13px 14px;
+  border: 1px solid rgba(245, 218, 191, 0.18);
+  border-radius: var(--radius-md);
+  margin: 26px 0 24px;
   font-size: 12px;
-  color: var(--secondary);
+  font-weight: 500;
+  color: var(--brand-cream);
 }
+
 .household-label app-icon {
   width: 18px;
   height: 18px;
+  color: var(--brand-cream);
 }
+
 .sidebar nav {
   display: grid;
-  gap: 8px;
+  gap: 6px;
 }
+
 .sidebar nav a {
   transition:
     background-color var(--motion-fast) var(--motion-ease),
-    color var(--motion-fast) var(--motion-ease);
+    color var(--motion-fast) var(--motion-ease),
+    box-shadow var(--motion-fast) var(--motion-ease);
   display: flex;
-  gap: 14px;
+  gap: 13px;
   align-items: center;
   text-decoration: none;
-  color: var(--text);
-  padding: 14px 12px;
-  border-radius: 12px;
-  font-size: 13px;
-  min-height: 52px;
+  color: rgba(255, 255, 255, 0.88);
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  font-size: 13.5px;
+  font-weight: 500;
+  min-height: 48px;
 }
+
 .sidebar nav a.active {
-  background: #adefe7;
-  color: var(--primary);
+  background: var(--brand-bordeaux);
+  color: #ffffff;
   font-weight: 600;
+  box-shadow: 0 4px 14px -2px rgba(0, 0, 0, 0.25);
 }
+
 .sidebar nav a:hover:not(.active) {
-  background: var(--background);
+  background: var(--brand-green-hover);
+  color: #ffffff;
 }
+
 .sidebar nav app-icon {
-  width: 22px;
-  height: 22px;
-  color: var(--secondary);
+  width: 20px;
+  height: 20px;
+  color: var(--brand-cream);
+  opacity: 0.9;
 }
+
+.sidebar nav a.active app-icon {
+  color: #ffffff;
+  opacity: 1;
+}
+
 .sidebar-bottom {
   margin-top: auto;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
+  padding-top: 22px;
+  border-top: 1px solid rgba(245, 218, 191, 0.16);
   display: grid;
   justify-items: start;
   gap: 12px;
 }
+
+.sidebar-bottom .badge {
+  background: rgba(245, 218, 191, 0.14);
+  color: var(--brand-cream);
+  border-color: rgba(245, 218, 191, 0.22);
+}
+
+.sidebar-bottom button {
+  color: rgba(255, 255, 255, 0.9) !important;
+  width: 100%;
+  justify-content: flex-start;
+  padding-left: 12px !important;
+}
+
+.sidebar-bottom button:hover:not(:disabled) {
+  background: var(--brand-green-hover) !important;
+  color: #ffffff !important;
+}
+
 .workspace {
-  margin-left: 264px;
+  margin-left: 268px;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
 }
+
+// Topbar — Warm translucent cream on desktop, Green on mobile
 .topbar {
-  height: 88px;
-  background: #ffffffd9;
-  border-bottom: 1px solid var(--border);
+  height: 82px;
+  background: rgba(245, 218, 191, 0.86);
+  border-bottom: 1px solid var(--border-strong);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -101,40 +155,59 @@
   position: sticky;
   top: 0;
   z-index: 15;
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
 }
+
 .desktop-title {
   display: flex;
   gap: 10px;
   align-items: center;
-  color: var(--text-secondary);
-  font-size: 12px;
+  color: var(--brand-green);
+  font-size: 13px;
+  font-weight: 500;
 }
+
 .desktop-title app-icon {
-  color: var(--secondary);
-  width: 20px;
-  height: 20px;
+  color: var(--brand-bordeaux);
+  width: 19px;
+  height: 19px;
 }
+
 .period-controls {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--secondary);
+  color: var(--brand-green);
   font-size: 12px;
 }
+
 .period-controls > app-icon {
-  width: 20px;
-  height: 20px;
+  width: 19px;
+  height: 19px;
+  color: var(--brand-bordeaux);
 }
+
 .period-controls input {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 10px 12px;
-  min-height: 44px;
-  color: var(--primary);
-  max-width: 180px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 9px 14px;
+  min-height: 42px;
+  color: var(--text);
+  font-weight: 600;
+  max-width: 185px;
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    box-shadow var(--motion-fast) var(--motion-ease);
 }
+
+.period-controls input:focus {
+  border-color: var(--brand-bordeaux);
+  box-shadow: var(--focus-ring);
+  outline: none;
+}
+
 main {
   width: 100%;
   max-width: 1320px;
@@ -143,6 +216,7 @@ main {
   flex: 1;
   outline: none;
 }
+
 .workspace-footer {
   display: flex;
   align-items: center;
@@ -150,51 +224,60 @@ main {
   gap: 8px;
   padding: 24px;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: 11px;
 }
+
 .workspace-footer app-icon {
   width: 15px;
   height: 15px;
+  color: var(--brand-green);
 }
+
 .bottom-nav,
 .mobile-brand,
 .mobile-logout {
   display: none;
 }
+
 .closed-notice {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 12px 16px;
-  border: 1px solid var(--border);
-  background: var(--surface-variant);
-  border-radius: 12px;
-  font-size: 12px;
-  color: var(--secondary);
+  padding: 13px 16px;
+  border: 1px solid rgba(15, 61, 58, 0.2);
+  background: var(--brand-green-soft);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--brand-green);
   margin-bottom: 24px;
 }
+
 .closed-notice app-icon {
   width: 18px;
   height: 18px;
+  color: var(--brand-bordeaux);
 }
+
 .refresh-error {
   margin-bottom: 20px;
 }
+
 @media (max-width: 1100px) and (min-width: 768px) {
   .sidebar {
-    width: 220px;
-    padding: 24px 16px;
+    width: 224px;
+    padding: 24px 14px;
   }
   .sidebar app-brand {
     transform: scale(0.88);
     transform-origin: left;
   }
   .workspace {
-    margin-left: 220px;
+    margin-left: 224px;
   }
   .sidebar nav a {
-    font-size: 12px;
-    padding: 12px 8px;
+    font-size: 12.5px;
+    padding: 11px 10px;
     gap: 10px;
   }
   .topbar {
@@ -204,9 +287,10 @@ main {
     padding: 28px 24px;
   }
   .desktop-title {
-    font-size: 11px;
+    font-size: 12px;
   }
 }
+
 @media (max-width: 767px) {
   .sidebar,
   .desktop-title {
@@ -214,12 +298,19 @@ main {
   }
   .workspace {
     margin-left: 0;
-    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    padding-bottom: calc(80px + env(safe-area-inset-bottom));
   }
   .topbar {
-    height: 80px;
+    height: 76px;
     padding: 0 16px;
     gap: 8px;
+    background: var(--brand-green);
+    border-bottom: 1px solid rgba(245, 218, 191, 0.16);
+    color: #ffffff;
+    --brand-title-color: #ffffff;
+    --brand-subtitle-color: var(--brand-cream);
+    --brand-mark-bg: var(--brand-bordeaux);
+    --brand-mark-color: var(--brand-cream);
   }
   .mobile-brand {
     display: block;
@@ -238,21 +329,26 @@ main {
   }
   .period-controls input {
     font-size: 11px;
-    padding: 7px;
+    padding: 7px 10px;
     max-width: 138px;
-    min-height: 40px;
-    border-radius: 999px;
-    background: var(--surface-variant);
+    min-height: 38px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(245, 218, 191, 0.3);
+    color: #ffffff;
+    color-scheme: dark;
+    box-shadow: none;
   }
   .mobile-logout {
     display: inline-flex;
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     padding: 6px;
+    color: var(--brand-cream) !important;
   }
   .mobile-logout app-icon {
-    width: 18px;
-    height: 18px;
+    width: 19px;
+    height: 19px;
   }
   main {
     padding: 24px 16px;
@@ -264,50 +360,53 @@ main {
     bottom: 0;
     left: 0;
     right: 0;
-    background: #fff;
-    border-top: 1px solid var(--border);
-    padding: 8px 4px calc(6px + env(safe-area-inset-bottom));
+    background: var(--brand-green);
+    border-top: 1px solid rgba(245, 218, 191, 0.16);
+    padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
     z-index: 30;
-    box-shadow: 0 -4px 20px #05393105;
+    box-shadow: 0 -6px 24px rgba(15, 61, 58, 0.22);
   }
   .bottom-nav a {
     display: grid;
     justify-items: center;
-    gap: 3px;
+    gap: 4px;
     text-decoration: none;
     font-size: 10px;
-    color: var(--text-secondary);
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.76);
     min-width: 0;
   }
   .bottom-nav a > span {
     transition: background-color var(--motion-fast) var(--motion-ease);
     display: grid;
     place-items: center;
-    width: 58px;
+    width: 56px;
     height: 32px;
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
   }
   .bottom-nav a.active {
     font-weight: 600;
-    color: var(--secondary);
+    color: #ffffff;
   }
   .bottom-nav a.active > span {
-    background: #adefe7;
+    background: var(--brand-bordeaux);
+    color: #ffffff;
   }
   .bottom-nav app-icon {
-    width: 21px;
-    height: 21px;
+    width: 20px;
+    height: 20px;
   }
   .workspace-footer {
     padding: 16px;
-    font-size: 9px;
+    font-size: 10px;
   }
   .closed-notice {
-    font-size: 11px;
+    font-size: 12px;
     padding: 12px;
     align-items: flex-start;
   }
 }
+
 @media (max-width: 359px) {
   .mobile-brand app-brand {
     transform: scale(0.68);
@@ -320,6 +419,6 @@ main {
     padding: 0 10px;
   }
   .mobile-logout {
-    width: 28px;
+    width: 30px;
   }
 }

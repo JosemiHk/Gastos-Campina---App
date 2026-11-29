@@ -1,0 +1,102 @@
+// Campiña Gastos — Official Visual Identity Design System
+// Palette: Bordeaux #6C151E · Green #0F3D3A · Cream #F5DABF
+// Target distribution: ~60% Cream, 25% Green, 10% Bordeaux, 5% Status/Accents
+
+:root {
+  // Brand Primaries
+  --brand-bordeaux: #6c151e;
+  --brand-bordeaux-hover: #851c27;
+  --brand-bordeaux-active: #541017;
+  --brand-bordeaux-soft: #f7e6e8;
+  --brand-bordeaux-muted: #a84550;
+
+  --brand-green: #0f3d3a;
+  --brand-green-hover: #1c5c57;
+  --brand-green-active: #0a2d2b;
+  --brand-green-deep: #0b2f2c;
+  --brand-green-soft: #e6f0ef;
+
+  --brand-cream: #f5dabf;
+  --brand-cream-soft: #fbf0e3;
+  --brand-cream-subtle: #fdf7f0;
+  --brand-cream-strong: #edd0b0;
+
+  // Complementary & Neutrals
+  --text: #111111;
+  --text-secondary: #5b5b5b;
+  --text-on-dark: #ffffff;
+  --text-on-dark-muted: #e7d2b4;
+  --border: #e7d2b4;
+  --border-strong: #d4b892;
+  --surface: #ffffff;
+  --surface-soft: var(--brand-cream-soft);
+  --surface-variant: #f6e7d6;
+  --background: var(--brand-cream);
+
+  // Semantic Status Tokens
+  --success: #3fae5a;
+  --success-bg: #eaf7ee;
+  --success-text: #1d6b31;
+  --success-border: #bce3c6;
+
+  --warning: #d8a126;
+  --warning-bg: #fdf5e2;
+  --warning-text: #855e0d;
+  --warning-border: #f0d79a;
+
+  --danger: #d94b4b;
+  --danger-bg: #fcecec;
+  --danger-text: #9e2424;
+  --danger-border: #f2bcbc;
+
+  // Legacy token aliases (keeps existing component references cohesive)
+  --primary: var(--brand-green);
+  --secondary: var(--brand-green);
+  --accent: var(--brand-bordeaux);
+  --error: var(--danger);
+
+  // Chart Palette (consistent, zero random colors)
+  --chart-1: #6c151e;
+  --chart-2: #0f3d3a;
+  --chart-3: #3fae5a;
+  --chart-4: #d8a126;
+  --chart-5: #a84550;
+  --chart-6: #1c5c57;
+
+  // Elevation & Radius
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px -2px rgba(15, 61, 58, 0.07), 0 1px 3px rgba(17, 17, 17, 0.04);
+  --shadow: 0 10px 28px -8px rgba(15, 61, 58, 0.1), 0 2px 8px -2px rgba(108, 21, 30, 0.05);
+  --shadow-lg: 0 20px 44px -12px rgba(15, 61, 58, 0.16), 0 4px 12px -2px rgba(17, 17, 17, 0.06);
+
+  // Focus Ring
+  --focus-ring: 0 0 0 3px rgba(108, 21, 30, 0.18);
+  --focus-outline: 2px solid var(--brand-bordeaux);
+
+  // Motion
+  --motion-fast: 150ms;
+  --motion-enter: 220ms;
+  --motion-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  // Angular Material 3 System Token Overrides
+  --mat-sys-primary: var(--brand-bordeaux);
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-secondary: var(--brand-green);
+  --mat-sys-on-secondary: #ffffff;
+  --mat-sys-surface: var(--surface);
+  --mat-sys-on-surface: var(--text);
+  --mat-sys-on-surface-variant: var(--text-secondary);
+  --mat-sys-surface-container: var(--surface-variant);
+  --mat-sys-surface-container-high: var(--surface);
+  --mat-sys-outline: var(--border);
+  --mat-sys-outline-variant: var(--border);
+  --mat-sys-error: var(--danger);
+  --mat-sys-on-error: #ffffff;
+  --mat-sys-corner-large: var(--radius-lg);
+  --mat-sys-corner-extra-large: var(--radius-xl);
+}

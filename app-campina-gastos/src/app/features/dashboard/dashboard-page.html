@@ -52,13 +52,18 @@
           [class.electricity]="service.code === 'electricity'"
           [class.internet]="service.code === 'internet'"
           ><app-icon [name]="service.icon" /></span
-        ><span class="badge" [class.pending]="receipt(service.code)?.status !== 'confirmed'">{{
-          receipt(service.code)?.status === 'confirmed'
-            ? 'Registrado'
-            : receipt(service.code)
-              ? 'Borrador'
-              : 'Sin recibo'
-        }}</span>
+        ><span
+          class="badge"
+          [class.pending]="receipt(service.code)?.status !== 'confirmed'"
+          [class.success]="receipt(service.code)?.status === 'confirmed'"
+          >{{
+            receipt(service.code)?.status === 'confirmed'
+              ? 'Registrado'
+              : receipt(service.code)
+                ? 'Borrador'
+                : 'Sin recibo'
+          }}</span
+        >
       </div>
       <p>{{ service.provider }}</p>
       <h2>{{ service.name }}</h2>

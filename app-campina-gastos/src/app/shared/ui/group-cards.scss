@@ -1,155 +1,217 @@
 .group-grid {
   display: grid;
-  gap: 12px;
+  gap: 14px;
 }
+
 .group-card {
   position: relative;
-  padding: 18px 20px;
+  padding: 20px 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  box-shadow: none;
 }
+
+.group-card:hover {
+  border-color: var(--border-strong);
+}
+
 .group-heading {
   flex: 1;
 }
+
 .group-heading h3 {
-  font-size: 14px;
+  font-size: 15px;
   margin: 0;
+  color: var(--text);
 }
+
 .group-heading p {
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .group-total {
   display: grid;
   justify-items: end;
-  gap: 4px;
+  gap: 5px;
 }
+
 .group-total > .money {
-  font-size: 20px;
-  color: var(--primary);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--brand-bordeaux);
 }
+
 .group-total > .muted:empty {
   display: none;
 }
+
 .detailed {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
+
 .detailed .group-card {
   display: block;
-  padding: 24px;
+  padding: 26px;
 }
+
 .detailed .group-heading {
   align-items: flex-start;
   flex-wrap: wrap;
   gap: 10px;
 }
+
 .detailed .group-heading .avatar {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   font-size: 12px;
 }
+
 .detailed .group-heading h3 {
-  font-size: 14px;
+  font-size: 15px;
 }
+
 .detailed .group-heading p {
-  font-size: 10px;
+  font-size: 11px;
 }
+
 .detailed .group-heading > .badge {
-  font-size: 9px;
-  padding: 3px 8px;
+  font-size: 10px;
+  padding: 3px 9px;
   margin-left: auto;
 }
+
 .detailed .group-total {
   display: grid;
   justify-items: center;
-  background: var(--background);
+  background: var(--surface-soft);
   border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 18px 12px;
+  border-radius: var(--radius-md);
+  padding: 18px 14px;
   margin: 20px 0;
 }
+
 .detailed .group-total > .muted {
   font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
+
 .detailed .group-total > .money {
   font-size: 32px;
+  color: var(--brand-bordeaux);
 }
+
 .breakdown {
   display: grid;
-  gap: 14px;
+  gap: 12px;
   margin: 20px 0;
-  font-size: 12px;
+  font-size: 13px;
 }
+
 .breakdown app-icon {
-  width: 16px;
-  height: 16px;
-  color: var(--secondary);
+  width: 17px;
+  height: 17px;
+  color: var(--brand-green);
 }
+
 .breakdown .row {
-  gap: 8px;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(231, 210, 180, 0.55);
 }
+
+.breakdown .row:last-child {
+  border-bottom: 0;
+}
+
 .breakdown .muted {
-  font-size: 10px;
+  font-size: 11px;
 }
+
 .breakdown strong {
-  font-weight: 500;
+  font-weight: 600;
+  color: var(--text);
 }
+
 .pay-button {
   width: 100%;
-  margin-top: 8px;
+  margin-top: 10px;
 }
+
 .received {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 8px;
-  font-size: 11px;
-  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--success-text);
+  background: var(--success-bg);
+  border: 1px solid var(--success-border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
   margin: 16px 0;
 }
+
 .payment-entry {
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-top: 1px solid var(--border);
-  font-size: 10px;
+  font-size: 11px;
   margin-top: 12px;
-  padding-top: 6px;
+  padding-top: 8px;
   color: var(--text-secondary);
 }
+
 .payment-entry .text-button {
-  font-size: 10px;
+  font-size: 11px;
+  color: var(--danger-text);
+  padding: 4px 8px;
 }
+
+.payment-entry .text-button:hover:not(:disabled) {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
 .detailed .special {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: center;
   gap: 0 24px;
 }
+
 .detailed .special .group-total {
   grid-column: 2;
   grid-row: 1 / span 2;
-  min-width: 160px;
+  min-width: 180px;
 }
+
 .detailed .special .breakdown {
   margin: 8px 0;
 }
+
 .detailed .special .group-heading > .badge {
   margin: 0;
 }
+
 .detailed .special .pay-button,
 .detailed .special .received,
 .detailed .special .payment-entry,
 .detailed .special .rule-note {
-  grid-column: 1 /-1;
+  grid-column: 1 / -1;
 }
+
 .rule-note {
-  font-size: 11px;
+  font-size: 12px;
   margin-bottom: 12px;
 }
+
 @media (max-width: 1200px) {
   .detailed {
     grid-template-columns: 1fr;
@@ -167,6 +229,7 @@
     font-size: 16px;
   }
 }
+
 @media (max-width: 767px) {
   .group-card {
     padding: 16px;
@@ -176,13 +239,13 @@
     gap: 10px;
   }
   .group-heading h3 {
-    font-size: 13px;
+    font-size: 14px;
   }
   .group-heading p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .group-total > .money {
-    font-size: 18px;
+    font-size: 19px;
   }
   .avatar {
     width: 36px;
@@ -200,7 +263,7 @@
     padding: 14px 16px;
   }
   .detailed .group-total > .money {
-    font-size: 32px;
+    font-size: 30px;
   }
   .detailed .group-heading h3 {
     font-size: 15px;

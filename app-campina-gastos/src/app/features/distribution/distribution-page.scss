@@ -4,134 +4,178 @@
   gap: 24px;
   align-items: center;
 }
-.distribution-overview > .eyebrow,
+
 .distribution-overview .eyebrow {
-  color: #bce0d6;
+  color: var(--brand-cream);
   font-size: 11px;
 }
+
 .distribution-overview > div:first-child > .money {
   display: block;
   font-size: 46px;
-  line-height: 1.2;
+  font-weight: 700;
+  line-height: 1.18;
   margin: 12px 0 6px;
-  letter-spacing: -1.5px;
+  letter-spacing: -0.04em;
+  color: #ffffff;
 }
+
 .distribution-overview > div:first-child > p {
   margin: 8px 0 0;
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .service-summary {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
+
 .service-summary > div {
   display: grid;
   gap: 6px;
-  background: #ffffff0b;
-  border: 1px solid #ffffff18;
-  border-radius: 12px;
-  padding: 16px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(245, 218, 191, 0.2);
+  border-radius: var(--radius-md);
+  padding: 16px 14px;
   font-size: 11px;
+  color: var(--text-on-dark-muted);
 }
+
 .service-summary app-icon {
-  color: #adefe7;
+  color: var(--brand-cream);
   width: 20px;
   height: 20px;
 }
+
 .service-summary strong {
   font-size: 17px;
+  color: #ffffff;
 }
+
 .fixed-rule {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
   display: flex;
   gap: 12px;
   align-items: center;
-  border-top: 1px solid #ffffff25;
+  border-top: 1px solid rgba(245, 218, 191, 0.2);
   padding-top: 20px;
-  font-size: 12px;
-  color: #d7ebe4;
+  font-size: 12.5px;
+  color: var(--text-on-dark-muted);
 }
+
+.fixed-rule strong {
+  color: #ffffff;
+}
+
 .fixed-rule app-icon {
-  color: #adefe7;
+  color: var(--brand-cream);
 }
+
 .section-subtitle {
-  font-size: 12px;
-  margin: 8px 0 0;
+  font-size: 13px;
+  margin: 6px 0 0;
 }
+
 .partial {
   margin-top: 20px;
 }
+
 .explanation {
   margin-top: 28px;
   padding: 0;
-  box-shadow: none;
+  overflow: hidden;
 }
+
 .explanation summary {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   cursor: pointer;
-  padding: 24px;
+  padding: 22px 26px;
+  transition: background-color var(--motion-fast) var(--motion-ease);
 }
+
+.explanation summary:hover {
+  background: var(--brand-cream-subtle);
+}
+
 .explanation summary .muted {
-  font-size: 11px;
+  font-size: 12px;
 }
+
 .explanation summary .row {
   font-size: 15px;
-  color: var(--primary);
+  color: var(--brand-green);
 }
+
 .explanation-body {
-  padding: 0 24px 24px;
+  padding: 0 26px 26px;
 }
+
 .formula {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 20px 0;
+  padding: 18px 0;
   border-top: 1px solid var(--border);
 }
+
 .formula h3 {
   font-size: 14px;
 }
+
 .formula p {
-  font-size: 12px;
+  font-size: 12.5px;
   margin: 0;
 }
+
 .explanation-body .rule-note {
-  margin-top: 4px;
+  margin-top: 8px;
 }
+
 .verified-total {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  padding-top: 24px;
-  font-size: 12px;
+  padding-top: 22px;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 500;
 }
+
 .verified-total strong {
-  font-size: 20px;
-  color: var(--primary);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brand-bordeaux);
 }
+
 .close-area {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
   margin-top: 28px;
-  padding: 24px;
+  padding: 24px 26px;
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
 }
+
 .close-area h3 {
-  font-size: 14px;
+  font-size: 15px;
   margin: 0 0 4px;
 }
+
 .close-area p {
-  font-size: 12px;
+  font-size: 12.5px;
   margin: 0;
 }
+
 @media (max-width: 1100px) {
   .distribution-overview {
     grid-template-columns: 1fr;
@@ -143,12 +187,13 @@
     padding: 12px;
   }
   .fixed-rule {
-    font-size: 11px;
+    font-size: 12px;
   }
   .service-summary strong {
     font-size: 15px;
   }
 }
+
 @media (max-width: 767px) {
   .distribution-overview {
     padding: 24px;
@@ -177,7 +222,7 @@
     font-size: 11px;
   }
   .section-heading > .badge {
-    font-size: 9px;
+    font-size: 10px;
     white-space: nowrap;
   }
   .explanation summary {
@@ -192,10 +237,10 @@
   }
   .verified-total {
     align-items: flex-start;
-    font-size: 11px;
+    font-size: 12px;
   }
   .verified-total strong {
-    font-size: 17px;
+    font-size: 18px;
   }
   .close-area {
     padding: 20px;

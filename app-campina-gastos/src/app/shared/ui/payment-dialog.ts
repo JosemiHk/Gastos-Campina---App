@@ -44,7 +44,7 @@ import { formatMoney } from '../../domain/money';
       </button></mat-dialog-actions
     >`,
   styles:
-    '.amount{display:block;font-size:28px;color:var(--primary);margin:12px 0 24px}textarea{resize:vertical}',
+    '.amount{display:block;font-size:30px;font-weight:700;color:var(--brand-bordeaux);margin:10px 0 22px}textarea{resize:vertical}',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class PaymentDialog {
